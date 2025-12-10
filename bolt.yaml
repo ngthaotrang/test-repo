@@ -1,0 +1,7 @@
+envfile: .env.tpl
+project_id: "1765335098416"
+project_name: ai-voice-agent-test
+services: {}
+ingress: null
+vm:
+  name: aivoiceagenttest
